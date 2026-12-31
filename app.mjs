@@ -7,6 +7,10 @@ const port = process.env.PORT || 4000;
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  return res.json({ message: "API is running" });
+});
+
 app.get("/profiles", (req, res) => {
   return res.json({
     data: {
